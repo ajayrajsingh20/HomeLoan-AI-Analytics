@@ -1,0 +1,13 @@
+﻿metric,value
+retail_applications,10000
+home_loan_applications,2782
+test_observations,560
+accuracy_pct,82.86
+precision_pct,81.97
+recall_pct,90.09
+f1_score_pct,85.84
+roc_auc,0.8846
+true_negative,173
+false_positive,64
+false_negative,32
+true_positive,291
